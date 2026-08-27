@@ -14,3 +14,15 @@ git config : 이름, 이메일 체크 가능, 변경 가능
 
 로그 확인
 git log
+
+로컬 저장소에서 github 원격 저장소 주소를 등록
+git remote add origin https://github.com/seyeon112/test.git
+
+생성한 커밋들을 깃허브에 전송하기 (푸시)
+git push -u origin master
+
+fork
+하나의 저장소를 다른 계정으로 복사하는 것
+git 명령어가 아니라 github의 기능
+다른 사람의 github 계정 저장소에서 fork를 눌러 내 계정 저장소로 저장하는 것
+
